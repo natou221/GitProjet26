@@ -316,6 +316,24 @@ nav ul li a.active {
   font-size: 0.9rem;
 }
 
+/* --- Bouton Artiste --- */
+.btn-artist {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 24px;
+  background: #e94560;
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-artist:hover {
+  background: #c33b52;
+  transform: scale(1.05);
+}
+
 /* --- Contact Page --- */
 .contact-section {
   max-width: 600px;
